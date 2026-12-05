@@ -1,0 +1,328 @@
+.threat-intelligence-page {
+    padding: 25px;
+    color: var(--text-primary, #1e293b);
+}
+
+.ti-page-header,
+.ti-history-heading,
+.ti-result-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.ti-page-header {
+    margin-bottom: 25px;
+}
+
+.ti-page-header h1 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.ti-page-header p,
+.ti-section-heading p,
+.ti-history-heading p,
+.ti-result-heading p {
+    color: #64748b;
+    margin: 0;
+}
+
+.ti-header-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.ti-search-card,
+.ti-sources-card,
+.ti-history-card {
+    background: var(--card-bg, #ffffff);
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 24px;
+}
+
+.ti-section-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.ti-section-heading > svg {
+    color: #2563eb;
+    margin-top: 3px;
+}
+
+.ti-section-heading h2,
+.ti-history-heading h2,
+.ti-result-heading h2 {
+    margin: 0 0 7px;
+    font-size: 19px;
+}
+
+.ti-search-form {
+    display: flex;
+    gap: 12px;
+}
+
+.ti-search-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+}
+
+.ti-search-form input:focus {
+    border-color: #2563eb;
+}
+
+.ti-search-form button,
+.ti-refresh-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.ti-search-form button {
+    padding: 12px 20px;
+    background: #2563eb;
+    color: white;
+}
+
+.ti-search-form button:disabled,
+.ti-refresh-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.ti-error {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    color: #dc2626;
+    background: #fee2e2;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.ti-results {
+    margin-bottom: 25px;
+}
+
+.ti-result-heading {
+    margin-bottom: 18px;
+}
+
+.ti-status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.ti-low-risk {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.ti-suspicious {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.ti-high-risk {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.ti-unknown {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+.ti-result-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.ti-info-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: var(--card-bg, #ffffff);
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 12px;
+    padding: 18px;
+    min-width: 0;
+}
+
+.ti-info-card svg {
+    color: #2563eb;
+}
+
+.ti-info-card span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.ti-info-card strong {
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.ti-sources-card h3 {
+    margin-top: 0;
+}
+
+.ti-sources-card > p {
+    color: #64748b;
+}
+
+.ti-source-list {
+    margin-top: 15px;
+}
+
+.ti-source-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.ti-source-item div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.ti-source-item div span {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.ti-source-type {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.ti-no-sources,
+.ti-empty {
+    padding: 20px;
+    text-align: center;
+    color: #64748b;
+}
+
+.ti-disclaimer {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    background: #eff6ff;
+    color: #1d4ed8;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.ti-history-heading {
+    margin-bottom: 20px;
+}
+
+.ti-refresh-button {
+    padding: 9px 13px;
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.ti-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.ti-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.ti-table th,
+.ti-table td {
+    padding: 14px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 13px;
+}
+
+.ti-table th {
+    color: #64748b;
+    background: #f8fafc;
+    font-weight: 600;
+}
+
+.ti-spin {
+    animation: ti-spin-animation 1s linear infinite;
+}
+
+@keyframes ti-spin-animation {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 900px) {
+    .ti-result-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .threat-intelligence-page {
+        padding: 15px;
+    }
+
+    .ti-search-form {
+        flex-direction: column;
+    }
+
+    .ti-search-form button {
+        width: 100%;
+    }
+
+    .ti-result-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ti-result-heading,
+    .ti-history-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .ti-header-icon {
+        display: none;
+    }
+}

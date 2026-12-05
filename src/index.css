@@ -1,0 +1,120 @@
+/* =================================
+   INTELLIGENT CYBERSECURITY PLATFORM
+   GLOBAL DESIGN SYSTEM
+================================= */
+
+/* 1. Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* 2. Global Variables */
+:root {
+  font-family: 'Inter', sans-serif;
+
+  --bg-primary: #080d19;
+  --bg-secondary: #0d1424;
+  --bg-card: #111c30;
+  --bg-card-hover: #17243a;
+
+  --color-primary: #00d4ff;
+  --color-secondary: #8b5cf6;
+
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --border-color: #243149;
+
+  --sidebar-width: 260px;
+
+  color-scheme: dark;
+}
+
+/* 3. Reset Default Browser Styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 4. Main HTML */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* 5. Body */
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+
+  font-family: 'Inter', sans-serif;
+
+  overflow-x: hidden;
+}
+
+/* 6. Buttons */
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+/* 7. Links */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 8. Inputs */
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: var(--text-primary);
+}
+
+/* 9. Images */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* 10. Scrollbar Design */
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+/* 11. Text Selection */
+
+::selection {
+  background: var(--color-primary);
+  color: #080d19;
+}
